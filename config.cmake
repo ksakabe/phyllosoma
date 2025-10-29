@@ -13,7 +13,7 @@
 #set(MACHIKANIA_BUILD pico_ili9488)
 
 # Raspberry Pi Pico + Waveshare Pico-ResTouch
-set(MACHIKANIA_BUILD pico_restouch)
+#set(MACHIKANIA_BUILD pico_restouch)
 
 # Raspberry Pi Pico + PicoCalc
 #set(MACHIKANIA_BUILD pico_picocalc)
@@ -24,6 +24,9 @@ set(MACHIKANIA_BUILD pico_restouch)
 
 # Seeed XIAO RP2040 + NTSC Video out for Puerulus
 #set(MACHIKANIA_BUILD xiao_ntsc)
+
+# Raspberry Pi Pico + ST7789V LCD
+set(MACHIKANIA_BUILD pico_st7789v)
 
 ################################
 # Do not touch the lines below #
@@ -40,6 +43,8 @@ elseif (MACHIKANIA_BUILD STREQUAL "pico_ntsc")
 	set(MACHIKANIA_GRAPH_LIB rp2040_pwm_ntsc_textgraph)
 elseif (MACHIKANIA_BUILD STREQUAL "xiao_ntsc")
 	set(MACHIKANIA_GRAPH_LIB rp2040_pwm_ntsc_textgraph)
+elseif (MACHIKANIA_BUILD STREQUAL "pico_st7789v")
+        set(MACHIKANIA_GRAPH_LIB st7789v_spi)
 else()
 	set(MACHIKANIA_GRAPH_LIB ili9341_spi)
 endif()

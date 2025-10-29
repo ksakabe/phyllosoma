@@ -1,0 +1,15 @@
+# ビルドディレクトリ
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# バイナリファイル
+*.bin
+*.elf
+*.uf2
+*.hex
+
+# その他の生成物
+*.log
+*.map
+*.*~

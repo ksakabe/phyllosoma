@@ -60,6 +60,12 @@
 #define KMBASIC_RP2040 1
 #endif
 
+#ifdef LCD_ST7789
+#undef LCD_ST7789
+#define LCD_ST7789 1
+#define LCD_ILI9xxx 0
+#endif
+
 #define IO_SPI_TX SD_SPI_TX
 #define IO_SPI_RX SD_SPI_RX
 #define IO_SPI_SCK SD_SPI_SCK
